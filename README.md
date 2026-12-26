@@ -77,7 +77,7 @@ Your little donations help in creating better Cyber World via experiments. You a
 * BTC address: bc1qsmuuhkph59qwv4q87p2w4lzudysym72vjqjfa8
 
 # Help/Support
-For any help/support, iam mostly active on Instagram  @coding_memz, [Telegram](https://www.cyox2.com/p/contact.html)
+For any help/support, iam mostly active on, [Telegram](https://www.cyox2.com/p/contact.html)
 * Check Our ![Blog](https://www.cyox2.com/)
 
 # Screenshots++
